@@ -1,6 +1,5 @@
 ## General
-* home
-* Rules and Responsibilities
+* [Home](https://github.com/samanthavz/team-tech/wiki/)
 
 ## design
 * Job Stories
