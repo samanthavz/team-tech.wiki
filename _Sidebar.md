@@ -1,23 +1,25 @@
 ## General
 * [Home](https://github.com/samanthavz/team-tech/wiki/)
+* Taakverdeling
 
 ## design
 * Job Stories
 * Style Guide
-* Wireflow
+* Design & Wireflow
 
 ## Technologies
-* Github branches
+* Git strategies
 * Database
 * Templating Engine
 * Code Standards
-* Linter
+* Linters & formatters
+
 
 ## Topics
-* Topic: martijn
-* Topic: zain
-* [Topic: jabir](https://github.com/samanthavz/team-tech/wiki/Topic:-Login-%23Jabir)
-* Topic: samantha
+* Topics: martijn
+* Topics: zain
+* [Topics: jabir](https://github.com/samanthavz/team-tech/wiki/Topic:-Login-%23Jabir)
+* Topics: samantha
 
 ## Meta
 * Feedback
