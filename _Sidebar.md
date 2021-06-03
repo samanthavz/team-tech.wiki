@@ -10,7 +10,7 @@
 ## Technologies
 * [Git strategies](https://github.com/samanthavz/team-tech/wiki/Git)
 * [Code Standards](https://github.com/samanthavz/team-tech/wiki/Code-Standards)
-* [Templating Engine]()
+* [Templating Engine](https://github.com/samanthavz/team-tech/wiki/Templating-Engine)
 * Database
 
 

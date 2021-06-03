@@ -1,0 +1,31 @@
+# 👨‍👨‍👦‍👦 verdeling
+
+Om het samenwerken goed te laten verlopen hebben we een taakverdeling opgesteld. Zo voorkomen we dat we dezelfde feature hebben en weten we precies wie wat doet. Hieronder staat gedocumenteerd wie waarmee bezig is tijdens het groepsproject.
+
+## Jabir
+
+* Inloggen & registreren feature
+* ..
+* ..
+* ..
+
+## Martijn
+
+* Wiki setup
+* Websocket chatfunctie d.m.v. socket.io
+* ..
+* ..
+
+## Samantha
+
+* Git leader
+* MVC (oftewel model-view-controller) opzetten aan het begin
+* Profiel aanpassen feature
+* API toevoegen 
+
+## Zain
+
+* Filteren
+* Mongoose toepassen
+* ..
+* ..
