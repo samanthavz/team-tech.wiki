@@ -34,7 +34,7 @@ Als we code op een feature branch willen mergen naar bijvoorbeeld dev, maken we 
 * De request moet 2 reviews hebben
 * Als je een pull request reviewed laat de commentaar of feedback achter
 
-De feature & topic branches daarintegen zijn wel open voor mergen zonder toestemming van teamleden. Dit betekent niet dat een pull request gegenegeerd moet worden, we streven naar zoveel mogelijk feedback en commentaar op de pull request. We hebben dit zo gedaan omdat het anders zou betekenen dat iemand op het team moet wachten totdat ze online zijn om zijn code te kunnen mergen met een andere feature branch. Aangezien we maar twee weken hebben voor dit project zou het te veel tijd in beslag nemen.
+De feature & topic branches daarintegen zijn wel open voor mergen zonder toestemming van teamleden. Dit betekent niet dat een pull request gegenegeerd moet worden, we streven naar zoveel mogelijk feedback en commentaar op de pull request. We hebben dit zo gedaan omdat het anders zou betekenen dat iemand op het team moet wachten totdat ze online zijn om zijn code te kunnen mergen met een andere feature branch. Aangezien we maar twee weken hebben voor dit project zou het te veel tijd in beslag nemen. Om dit bij andere gevallen zo goed mogelijk op te lossen hebben we afgesproken om een whatsapp bericht in de groep achter te laten zodra je een pull request hebt gemaakt. Zo weet iedereen wanneer het slim is om even github te bekijken.
 
 #### Commits
 

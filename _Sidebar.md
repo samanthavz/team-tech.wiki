@@ -1,6 +1,6 @@
 ## General
 * [Home](https://github.com/samanthavz/team-tech/wiki/)
-* Taakverdeling
+* [Taakverdeling]()
 
 ## design
 * Job Stories
@@ -8,11 +8,10 @@
 * Design & Wireflow
 
 ## Technologies
-* Git strategies
-* Code Standards
+* [Git strategies](https://github.com/samanthavz/team-tech/wiki/Git)
+* [Code Standards](https://github.com/samanthavz/team-tech/wiki/Code-Standards)
+* [Templating Engine]()
 * Database
-* Templating Engine
-* Linters & formatters
 
 
 ## Topics
