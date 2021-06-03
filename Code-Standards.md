@@ -19,7 +19,7 @@ We hebben gezamelijk afgesproken om als linter ```ESLINT``` te gebruiken en als 
 
 We hebben ook een custom run script in ons project staan. Dit is zodat, als je dat wilt, je een command kan intypen voor een linter check.
 
-<img src="./images/linter2.png" alt="errors eslint in terminal" width="450"/>
+<img src="./images/linter2.PNG" alt="errors eslint in terminal" width="450"/>
 
 ---
 
