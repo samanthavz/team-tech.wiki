@@ -58,4 +58,4 @@ Voor die commits gebruiken we de terminal en niet de website. Waarom? Het is sim
 - Afbeelding: Pongpipat, E. C. M. (z.d.). 12 Branching (git branch) | Git & GitHub Tutorial for Scientists: It’s Not Only for Programmers. gitbookdown. Geraadpleegd op 3 juni 2021, van https://gitbookdown.dallasdatascience.com/branching-git-branch.html
 
 
-Ga verder naar [Code standards](https://github.com/samanthavz/project-tech/wiki/Text-Editor) om te lezen hoe wij als team onze code afstemmen om het zo consistent mogelijk te maken.
+Ga verder naar [Code standards](https://github.com/samanthavz/team-tech/wiki/Code-Standards) om te lezen hoe wij als team onze code afstemmen om het zo consistent mogelijk te maken.
