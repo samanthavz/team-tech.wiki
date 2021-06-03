@@ -9,9 +9,9 @@
 
 ## Technologies
 * Git strategies
+* Code Standards
 * Database
 * Templating Engine
-* Code Standards
 * Linters & formatters
 
 
