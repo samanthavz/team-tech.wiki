@@ -18,7 +18,7 @@
 * Topics: martijn
 * Topics: zain
 * [Topics: jabir](https://github.com/samanthavz/team-tech/wiki/Topic-Login-%23Jabir)
-* Topics: samantha
+* [Topics: samantha](https://github.com/samanthavz/team-tech/wiki/topics-samantha)
 
 ## Meta
 * Feedback
