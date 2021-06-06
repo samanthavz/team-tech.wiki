@@ -18,7 +18,7 @@ Om het samenwerken goed te laten verlopen hebben we een taakverdeling opgesteld.
 
 ## Samantha
 
-* Git leader
+* Git leader + database
 * MVC (oftewel model-view-controller) opzetten aan het begin
 * Profiel aanpassen feature
 * API toevoegen 
