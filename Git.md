@@ -16,13 +16,16 @@ Je kan voor jezelf en je team invullen wanneer je commits maakt, hoe je commits 
 
 #### Branches
 
-Aangezien we nu in een team werken, zijn branches een belangrijk aspect geworden binnen GIT. We hebben samen besproken wanneer we een nieuwe branch beginnen en hoe we dit indelen. We hebben 3 belangrijke richtingen:
+Aangezien we nu in een team werken, zijn branches een belangrijk aspect geworden binnen GIT. We hebben samen besproken wanneer we een nieuwe branch beginnen en hoe we dit indelen. We hebben 4 belangrijke richtingen:
 
 * main
 * dev
 * features & topics
+* sub-branches
 
 We hebben dus de main branch. Hier is aan het begin een simpele opzet voor gemaakt door de Git leader. We pushen hier verder niet veel naar. De main branch mag alleen bestaan uit volledig werkende code. Dit zal dus ook uiteindelijk de code zijn die gedeployed wordt op heroku. I.p.v. main werken we dus vooral met de dev branch. Dit doen we zodat we een branch hebben om alles op te testen wanneer we code en features samenvoegen. Zo is main geen "test" branch. We mergen pas stukken code naar dev (zoals features), als het werkt. Als laatste hebben we dus aparte branches voor elke feature en topic. Zo hebben we bijvoorbeeld de mvp op zo'n branch gemaakt toen we dat aan het opzetten waren. Deze branches is waar we het meeste naar committen. Dit is vaak nog niet werkende code, maar de code waar we op dat moment lokaal aan werken.
+
+Deze branches hebben ook allemaal sub-branches. Denk bijvoorbeeld aan de frontend en de backend van een feature. Ook zijn er andere aftakkingen zoals linters en readme. 
 
 We hopen natuurlijk merge conflicts te voorkomen, maar als het toch voorkomt dan komen we daarvoor samen om te bepalen welke code moet blijven en welke code weg gaat.
 
