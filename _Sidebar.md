@@ -11,7 +11,7 @@
 * [Git strategies](https://github.com/samanthavz/team-tech/wiki/Git)
 * [Code Standards](https://github.com/samanthavz/team-tech/wiki/Code-Standards)
 * [Templating Engine](https://github.com/samanthavz/team-tech/wiki/Templating-Engine)
-* Database
+* [Database](https://github.com/samanthavz/team-tech/wiki/Database)
 
 
 ## Topics
@@ -21,5 +21,5 @@
 * [Topics: samantha](https://github.com/samanthavz/team-tech/wiki/topics-samantha)
 
 ## Meta
-* Feedback
+* [Feedback](https://github.com/samanthavz/team-tech/wiki/Feedback)
 * Resources
