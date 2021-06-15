@@ -1,0 +1,27 @@
+## Chatbox
+Als mijn feature voor de team app heb ik gekozen om een chatbox tussen de gebruiker en het asiel van de honden te bouwen. Voor deze feature ga ik gebruik maken van een live message application. De bedoel is dat wanneer er een chat wordt gestuurd, de 2de partij deze meteen kan zien. Dit bericht wordt meteen opgeslagen in de database en wanneer de chat opnieuw wordt opgehaald komen alle oude berichten weer tevoorschijn.
+
+![chatvoorbeeld](https://i.imgur.com/eDR2HIL.png)
+
+### socket.io vs WebSocket
+Socket.io en WebSocket zijn beide erg populaire keuzes. Een paar verschillen tussen WebSocket en socket.io zijn
+* WebSocket zorgt voor een TCP (Transmission Control Protocol) connectie, terwijl socket.io een library is om de WebSocket connectie vanaf te halen
+* WebSocket heeft geen fallback, terwijl socket.io dit wel heeft.
+* WebSocket is een technology, terwijl socket.io een library is voor WebSocket.
+
+
+Hier een overzichtelijke vergelijking tussen Socket.io en Websocket:
+
+|  | Socket.io  | WebSocket |
+| ------------- | ------------- | ------------- |
+| Communicatie | Full duplex communicatie met TCP connectie  | Event based communicatie tussen browser en server |
+| Proxy en load balancer | ✅  | ❌ |
+| Supports broadcasting | ✅  | ❌ |
+| Supports fallback opties | ✅  | ❌ |
+
+## Socket.io
+Na het researchen heb ik er voor gekozen om te gaan werken met socket.io. 
+(Nog even komen met een uitleg waarom ik kies voor socket.io)
+
+## Bronnenlijst
+Pedamkar, P. (2021, 19 maart). WebSocket vs Socket.io. EDUCBA. https://www.educba.com/websocket-vs-socket-io/
