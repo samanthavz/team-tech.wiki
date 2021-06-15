@@ -19,8 +19,3 @@ Met de boven benoemde jobstories kunnen we ook meteen de requirements er aan gev
 | **Wanneer ik** een fout heb gemaakt ik mijn profiel **dan wil ik** deze opties kunnen aanpassen **zodat** ik de juiste informatie op mijn profiel heb staan | Profiel bewerken |
 | **Wanneer ik** honden wil gaan liken **dan wil ik** kunnen filteren **zodat** ik de juiste honden weergeven krijg. | Filteren |
 | **Wanneer ik** vragen heb over de honden **dan wil ik** contact kunnen opnemen met het asiel doormiddel van een chatbox **zodat** ik alle informatie heb in de app. | Chatbox |
-
-
-### 🥳 Happy flow
-
-...
