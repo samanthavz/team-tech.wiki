@@ -4,8 +4,7 @@
 
 ## design
 * [Job Stories](https://github.com/samanthavz/team-tech/wiki/job-stories)
-* [Style Guide](https://github.com/samanthavz/team-tech/wiki/styleguide)
-* [Design & Wireflow](https://github.com/samanthavz/team-tech/wiki/design-en-wireflow)
+* [Design & Styling](https://github.com/samanthavz/team-tech/wiki/Design-&-Styling)
 
 ## Technologies
 * [Git strategies](https://github.com/samanthavz/team-tech/wiki/Git)
