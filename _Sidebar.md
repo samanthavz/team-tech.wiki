@@ -3,9 +3,9 @@
 * [Taakverdeling](https://github.com/samanthavz/team-tech/wiki/Taakverdeling)
 
 ## design
-* Job Stories
-* Style Guide
-* Design & Wireflow
+* [Job Stories](https://github.com/samanthavz/team-tech/wiki/job-stories)
+* [Style Guide](https://github.com/samanthavz/team-tech/wiki/styleguide)
+* [Design & Wireflow](https://github.com/samanthavz/team-tech/wiki/design-en-wireflow)
 
 ## Technologies
 * [Git strategies](https://github.com/samanthavz/team-tech/wiki/Git)
