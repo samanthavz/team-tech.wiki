@@ -20,8 +20,7 @@ Hier een overzichtelijke vergelijking tussen Socket.io en Websocket:
 | Supports fallback opties | ✅  | ❌ |
 
 ## Socket.io
-Na het researchen heb ik er voor gekozen om te gaan werken met socket.io. 
-(Nog even komen met een uitleg waarom ik kies voor socket.io)
+Na het researchen heb ik er voor gekozen om te gaan werken met socket.io. Omdat ik best nieuw ben met chatboxen maken en backend op zichzelf vind ik een chatbox zelf maken al een hele uitdaging. Na het researchen bleek ik meer te kunnen vinden over hoe ik met Socket.io een chatbox kan maken en lijkt mij het dus ook een stuk fijner om deze te gebruiken.
 
 ## Bronnenlijst
 Pedamkar, P. (2021, 19 maart). WebSocket vs Socket.io. EDUCBA. https://www.educba.com/websocket-vs-socket-io/
