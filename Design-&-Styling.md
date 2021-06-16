@@ -1,5 +1,7 @@
 ### Het Design
-Het design dat we voor DoggoSwipe hebben gebruikt komt origineel af van Samantha. Als groep zijn wij op deze huisstijl verder gaan bouwen.
+Het design dat we voor DoggoSwipe hebben gebruikt komt origineel af van Samantha. Als groep zijn wij op deze huisstijl verder gaan bouwen. Omdat de CSS al grotendeels geschreven was hoeft de rest van de groep er alleen voor te zorgen dat wanneer er nieuwe elementen worden toegevoegd, deze een stijl krijgen die matchen met de kleuren die al gebruikt zijn. Deze kleuren kunnen grotendeels gewoon overgenomen worden.
+
+
 De originele pagina's zagen er als volgt uit:
 
 <img src="https://github.com/samanthavz/project-tech/wiki/images/hifi1.png" width="33%" alt="Doggo home">
