@@ -1,7 +1,7 @@
 ## Chatbox
 Als mijn feature voor de team app heb ik gekozen om een chatbox tussen de gebruiker en het asiel van de honden te bouwen. Voor deze feature ga ik gebruik maken van een live message application. De bedoel is dat wanneer er een chat wordt gestuurd, de 2de partij deze meteen kan zien. Dit bericht wordt meteen opgeslagen in de database en wanneer de chat opnieuw wordt opgehaald komen alle oude berichten weer tevoorschijn.
 
-![chatvoorbeeld](https://i.imgur.com/eDR2HIL.png)
+![chatvoorbeeld](https://camo.githubusercontent.com/37463f32c4d058653c948176175d4cebfc7bccce35a717582d8b3ea7de2e476c/68747470733a2f2f692e696d6775722e636f6d2f6e6b77426b4e752e706e67)
 
 ### socket.io vs WebSocket
 Socket.io en WebSocket zijn beide erg populaire keuzes. Een paar verschillen tussen WebSocket en socket.io zijn
