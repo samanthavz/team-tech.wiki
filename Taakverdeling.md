@@ -27,7 +27,7 @@ Om het samenwerken goed te laten verlopen hebben we een taakverdeling opgesteld.
 
 ## Zain
 
-* Filteren
-* Mongoose toepassen
-* ..
+* Filter uitwerken
+* Minifier
+* Applicatie live zetten
 * ..
