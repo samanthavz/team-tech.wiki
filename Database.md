@@ -8,7 +8,7 @@ Aangezien mijn database ook beveiligd is en niet toegankelijk voor iedereen, leg
 
 De database bestaat uit twee collecties: Doggos en Users. Deze twee collecties roepen we, naast de database, ook aan in onze code. In Doggos staat alle informatie van de accounts van de honden. Users bestaat uit alle geregistreerde users. Hieruit halen we ook informatie voor het filteren en inloggen. Hieronder zie je een diagram van de structuur.
 
-<img src="./images/database.png" alt="example branch structure" width="450"/>
+<img src="./images/database.png" alt="example branch structure" width="550"/>
 
 ## collecties
 
