@@ -21,4 +21,3 @@
 
 ## Meta
 * [Feedback](https://github.com/samanthavz/team-tech/wiki/Feedback)
-* Resources

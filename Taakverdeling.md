@@ -22,6 +22,8 @@ Om het samenwerken goed te laten verlopen hebben we een taakverdeling opgesteld.
 * MVC (oftewel model-view-controller) opzetten aan het begin
 * Profiel aanpassen feature
 * API toevoegen 
+* Wiki: "technologies" deel
+* Wiki: Eigen topic onderbouwen
 
 ## Zain
 

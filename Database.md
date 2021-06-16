@@ -12,7 +12,7 @@ De database bestaat uit twee collecties: Doggos en Users. Deze twee collecties r
 
 ## collecties
 
-🐕 Doggos
+### 🐕 Doggos
 Als eerst hebben we een ```Doggos``` collectie. Hierin staat alle informatie per hond opgeslagen in een JSON-format. Deze informatie bestaat uit: Name, images, content, breed, price, age, gender en een id. Hieronder zie je de JSON-format van één hond. Dit zou je makkelijk kunnen kopieëren, aanpassen en duplicaten binnen een database.
 
 ```json
@@ -28,22 +28,34 @@ Als eerst hebben we een ```Doggos``` collectie. Hierin staat alle informatie per
   }
 ```
 
-👨‍👩‍👦‍👦 Users
-De andere collectie heet Users. Dit wordt gebruikt voor inloggen/registreren. Hierin sla je uiteindelijk ook je likes, dislikes en andere filters op, zodat de app makkelijk voor jou kan filteren. Users bestaat uit: name, lastname, age, img, status, een liked array, een disliked array en maxage. Zie hieronder de JSON-format:
+### 👨‍👩‍👦‍👦 Users
+De andere collectie heet ```Users```. Dit wordt gebruikt voor inloggen/registreren. Hierin sla je uiteindelijk ook je likes, dislikes en andere filters op, zodat de app makkelijk voor jou kan filteren. Users bestaat uit: name, lastname, age, img, status, een liked array, een disliked array en maxage. Deze data wordt automatisch voor jou aangemaakt als je een account aanmaakt. Zie hieronder de JSON-format:
 
 ```json
   {
     "name": "Samantha",
     "lastname": "van Zandwijk",
     "age": "19",
+    "email": "blablabla@gmail.com",
+    "password": "secret hash",
     "status": "I'm looking for a cute dog!",
-    "img": "./images/profilepic.jpg",
+    "breed": [],
     "likedDoggos": [],
     "dislikedDoggos": [],
     "maxAge": 10
   }
 ```
+### 📱 msgs
 
+De collectie ```msgs``` wordt gebruikt voor het chatten. Deze data wordt automatisch aangemaakt als je een bericht stuurt. Hieronder zie je de JSON structuur. (Het is dus niet nodig om dit na te maken).
+
+```json
+  {
+    "msg": "insert msg",
+    "timeNow": "00:00",
+    "user": "GEBRUIKER",
+  }
+```
 
 Met deze informatie kan je makkelijk zelf onze database namaken. Volg de volgende stappen:
 

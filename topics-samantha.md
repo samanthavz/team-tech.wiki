@@ -2,9 +2,34 @@
 
 ## Profiel aanpassen
 
-Aangezien we allemaal een soortgelijke feature hadden voor de individuele opdracht, gaan we naast en topic allemaal nog een extra feature uitwerken. Dit doen we zodat de app completer is en zodat er meer ruimte is voor topics. Natuurlijk is dit meer werk en aangezien we maar twee weken hebben, ga ik de feature vrij simpel houden. Ik heb gekozen voor: **Het aanpassen van je profiel**. Ik ga ongeveer vijf input fields toevoegen, waarvan er twee belangrijk zijn voor het filteren. Dit gaat Zain verder uitwerken. Ik heb voor de profiel pagina het volgende design gemaakt:
+Aangezien we allemaal een soortgelijke feature hadden voor de individuele opdracht, gaan we naast en topic allemaal nog een extra feature uitwerken. Dit doen we zodat de app completer is en zodat er meer ruimte is voor topics. Natuurlijk is dit meer werk en aangezien we maar twee weken hebben, ga ik de feature vrij simpel houden. Ik heb gekozen voor: **Het aanpassen van je profiel**. Ik ga ongeveer vijf input fields toevoegen, waarvan er twee belangrijk zijn voor het filteren. Dit gaat Zain verder uitwerken met filteren. Ik heb voor de profiel pagina het volgende design gemaakt (en er naast hoe het is geworden met code):
 
 <img src="./images/profile_design.PNG" alt="adobe ux design of the profile-page" width="250"/>
+<img src="./images/profile_design2.PNG" alt="adobe ux design of the profile-page" width="280"/>
+
+De eerste form fields waren vrij makkelijk. Bij het ```breeds``` formulier ben ik wat langer bezig geweest. Ik heb meerdere NPM packages geïnstalleerd, veel docs gelezen en veel code toegepast. Ondanks dat is het me alleen niet gelukt om er een mooie dropdown van te maken die ik voor ogen had. Omdat we niet veel tijd hadden voor het teamgedeelte heb ik er dan ook maar voor gekozen om het standaard HTML select formulier aan te houden. Verder werkt hij wel helemaal, dus daar ben ik blij mee. 
+
+Breeds bestaat uit een functie waarin ik loop over alle data die meegestuurd wordt bij het formulier. Vervolgens check ik voor het juiste ID en vervang de data door de nieuwe meegestuurde data. Omdat breeds dus een ander verhaal is, heb ik die apart gezet in een if statement. Zie de volgende code:
+
+```js
+for (const item in data) {
+      let update = `${data[item]}`;
+      // console.log(item);
+      if (item === "breed") {
+          collection.findOneAndUpdate(
+            { _id: o_id },
+            { $set: {breed: chosenBreeds} }
+          )
+      } else {
+        await collection.findOneAndUpdate(
+          { _id: o_id },
+          { $set: { [item]: update } }
+        );
+      }
+    }
+
+```
+
 
 ---
 
@@ -15,7 +40,17 @@ Als topic heb ik iets gekozen uit [de lijst van backend](https://github.com/cmda
 
 Ik heb voor deze topic gekozen, omdat ik vind dat dit goed samen gaat met mijn idee voor profiel editten en voorkeuren instellen. Ik was van plan om eerst alle hondenrassen er handmatig in te zetten, maar met een API kan dit natuurlijk veel makkelijker en leer je er ook meer van.
 
-Ik ga dus met een API werken om data in te laden in mijn feature. Ik ga hiervoor op zoek naar een hondenras API om alle honderassen in laden in je profiel. Vervolgens kan je zoeken tussen al die rassen en voor jezelf instellen welke je wilt zien. Ik heb al rond gezocht en heb de volgende website gevonden: [The Dog API](https://documenter.getpostman.com/view/4016432/the-dog-api/RW81vZ4Z).
+Ik ga dus met een API werken om data in te laden in mijn feature. Ik ga hiervoor op zoek naar een hondenras API om alle honderassen in laden in je profiel. Vervolgens kan je zoeken tussen al die rassen en voor jezelf instellen welke je wilt zien. Ik heb al rond gezocht en heb de volgende website gevonden: [The Dog API](https://documenter.getpostman.com/view/4016432/the-dog-api/RW81vZ4Z). Het inladen van data ging erg simpel. Zie de volgende code om te zien hoe ik dit gedaan heb:
+
+```js
+apiFetch("https://api.thedogapi.com/v1/breeds?limit=200&page=0");
+async function apiFetch(url) {
+  const response = await fetch(url);
+  var data = await response.json();
+  data.forEach((item) => breeds.push(item.name));
+}
+
+```
 
 ---
 
