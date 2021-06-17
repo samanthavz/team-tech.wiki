@@ -44,3 +44,4 @@ Ik heb het bestand router.js gebruikt om te kijken hoe het in zijn werking gaat,
 
 - Hansen, R., Prevost, C., Oh, J., Soikis, M., & Hasson, E. (2019, 30 december). What is Minification | Why minify JS, HTML, CSS files | CDN Guide | Imperva. Learning Center. https://www.imperva.com/learn/performance/minification/-
 - Bazon, M., Lam, A., & van Velzen, R. (2021, 5 juni). npm: uglify-js. Npm. https://www.npmjs.com/package/uglify-js
+- Dalecky, V. (2021, 13 januari). npm: nano-css. Npm. https://www.npmjs.com/package/nano-css
