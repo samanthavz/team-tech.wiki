@@ -13,8 +13,9 @@ Om het samenwerken goed te laten verlopen hebben we een taakverdeling opgesteld.
 
 * Wiki setup
 * Websocket chatfunctie d.m.v. socket.io
-* ..
-* ..
+* Wiki: "Design"
+* Wiki: Socket.io topic
+* Filmje maken van app wanneer af
 
 ## Samantha
 
