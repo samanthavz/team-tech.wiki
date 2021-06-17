@@ -14,7 +14,7 @@ De originele pagina's zagen er als volgt uit:
 ### Nieuwe pagina's
 Op basis van dit design zijn de volgende pagina's er bij gemaakt, in dezelfde huisstijl
 
-<img src="https://github.com/samanthavz/project-tech/wiki/images/hifi5.png" width="24%" alt="Doggo register">
-<img src="https://github.com/samanthavz/project-tech/wiki/images/hifi5.png" width="24%" alt="Doggo edit">
-<img src="https://github.com/samanthavz/project-tech/wiki/images/hifi5.png" width="24%" alt="Doggo filter">
+<img src="https://i.imgur.com/jPdJwiZ.png" width="24%" alt="Doggo login">
+<img src="https://i.imgur.com/tUOVrZr.png" width="24%" alt="Doggo register">
+<img src="https://i.imgur.com/pUxqd78.png" width="24%" alt="Doggo edit">
 <img src="https://i.imgur.com/nkwBkNu.png" width="24%" alt="Doggo chat">
