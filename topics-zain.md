@@ -20,8 +20,6 @@ Als topic heb ik gekozen voor minification. Minification is het proces waarbij b
 Naast dat de computer je code begrijpt, is het ook belangrijk dat een andere developer weet hoe je jouw logica hebt toegepast op de code. Daarom gebruiken developers, dus ook wij, witruimtes om het meer leesbaar te maken en plaatsen we comments zodat het voor anderen ook duidelijk is.
 Dit is natuurlijk handig voor andere developers, maar onhandig wanneer een pagina wordt geladen, de code is namelijk langer en zorgt er dus voor dat het laden er langer overdoet.
 
-(VOORBEELD GEVEN VAN ONZE CODE)
-
 ### Hoe gebruik je een minifier?
 
 Ik heb gebruik gemaakt van [UglifyJS](https://www.npmjs.com/package/uglify-js) voor de javascript en [CSSNano](https://www.npmjs.com/package/cssnano) voor de CSS. Er zijn veel diensten beschikbaar om zowel je CSS als je Javascript te verkleinen en veel daarvan werken via een website, maar ik vind het handiger om via de command line het snel te doen en dus vandaar dat ik het met deze NPM packages heb gedaan.
