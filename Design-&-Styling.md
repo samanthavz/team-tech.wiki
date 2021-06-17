@@ -16,5 +16,5 @@ Op basis van dit design zijn de volgende pagina's er bij gemaakt, in dezelfde hu
 
 <img src="https://github.com/samanthavz/project-tech/wiki/images/hifi5.png" width="24%" alt="Doggo register">
 <img src="https://github.com/samanthavz/project-tech/wiki/images/hifi5.png" width="24%" alt="Doggo edit">
-<img src="https://github.com/samanthavz/project-tech/wiki/images/hifi5.png" width="24%" alt="Doggo filter">
+<img src="./images/profile_design.PNG" width="24%" alt="Doggo filter">
 <img src="https://i.imgur.com/nkwBkNu.png" width="24%" alt="Doggo chat">
