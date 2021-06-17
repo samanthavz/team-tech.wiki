@@ -30,4 +30,3 @@ Om het samenwerken goed te laten verlopen hebben we een taakverdeling opgesteld.
 * Filter uitwerken
 * Minifier
 * Applicatie live zetten
-* ..
