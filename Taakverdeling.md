@@ -5,9 +5,8 @@ Om het samenwerken goed te laten verlopen hebben we een taakverdeling opgesteld.
 ## Jabir
 
 * Inloggen & registreren feature
-* ..
-* ..
-* ..
+* Passowrd Hash
+* Nodemailer na registratie
 
 ## Martijn
 
